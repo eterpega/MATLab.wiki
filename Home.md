@@ -1,10 +1,6 @@
 Welcome to the MATLab wiki!
 
-
-~ { #euler }
-e = \lim_{n\to\infty} \left( 1 + \frac{1}{n} \right)^n
-~
-
+$$-b \pm \sqrt{b^2 - 4ac} \over 2a$$
 
 ## LaTeX
 
